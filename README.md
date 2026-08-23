@@ -1,6 +1,6 @@
 Hi there 👋
 
-I’m Jeevita. I’m currently pursuing my second year of B.Tech in Information Technology.
+I’m Jeevitha. I’m currently pursuing my second year of B.Tech in Information Technology.
 # 💫 About Me:
 🚀 I’m currently working on: Building beginner-friendly web and software projects<br>
 🤝 I’m looking to collaborate on: Student projects and hackathon ideas<br>
