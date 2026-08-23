@@ -23,5 +23,3 @@ I’m Jeevitha. I’m currently pursuing my second year of B.Tech in Information
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
 
-
-[![](https://komarev.com/ghpvc/?username=Jeevithasudhakar&icon=0&color=0)](https://visitcount.itsvg.in)
