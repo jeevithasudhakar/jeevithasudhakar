@@ -22,12 +22,6 @@ I’m Jeevitha. I’m currently pursuing my second year of B.Tech in Information
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Jeevithasudhakar&theme=default&hide_border=false&include_all_commits=true&count_private=false)
 
-## Most Used Languages:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jeevithasudhakar&theme=default&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
 
 [![](https://komarev.com/ghpvc/?username=Jeevithasudhakar&icon=0&color=0)](https://visitcount.itsvg.in)
