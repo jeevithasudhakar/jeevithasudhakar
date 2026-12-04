@@ -27,6 +27,5 @@ I’m JEEVITHA. I’m currently pursuing my second year of B.Tech in Information
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jeevithasudhakar&show_icons=true&theme=tokyonight)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jeevithasudhakar&layout=compact&theme=tokyonight)
 
