@@ -11,7 +11,8 @@ I’m JEEVITHA. I’m currently pursuing my second year of B.Tech in Information
 
 ## 🌐 Socials:
 
-[LinkedIn](https://www.linkedin.com/in/jeevitha-sudhakar-)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeevitha-sudhakar-)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jeevithasudhakar7@gmail.com)
 
 # 💻 Tech Stack:
